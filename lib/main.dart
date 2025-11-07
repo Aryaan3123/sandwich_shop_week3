@@ -13,7 +13,6 @@ class App extends StatelessWidget {
       title: 'Sandwich Shop App',
       home: Scaffold(
         appBar: AppBar(title: const Text('Sandwich Counter')),
-        // The bit that you need to update starts from here
         body: Center(
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
